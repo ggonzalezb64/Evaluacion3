@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Notas</title>
+    <link rel="stylesheet" type="text/css" href="/static/css/estilos.css">
+</head>
+<body>
+    <div class="form-container">
+        <form method="post" action="/ejercicioUno">
+            <label for="tNota1">Nota 1:</label><br>
+            <input type="text" id="tNota1" name="tNota1"><br>
+            <br>
+            <label for="tNota2">Nota 1:</label><br>
+            <input type="text" id="tNota2" name="tNota2"><br>
+            <br>
+            <label for="tNota3">Nota 3:</label><br>
+            <input type="text" id="tNota3" name="tNota3"><br>
+            <br>
+            <label for="tAsistencia">Asistencia:</label><br>
+            <input type="text" id="tAsistencia" name="tAsistencia"><br>
+            <br>
+
+            <input type="submit" value="Enviar">
+            <a href="/" class="button">Volver</a>
+            <br><br>
+            {% if promedio %}
+                {{promedio}}
+            {% endif %}
+                <br>
+            {% if conclusion %}
+                {{conclusion}}
+            {% endif %}
+        </form>
+    </div>
+</body>
+</html>

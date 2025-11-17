@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Comparador de nombres</title>
+    <link rel="stylesheet" type="text/css" href="/static/css/estilos.css">
+</head>
+<body>
+    <div class="form-container">
+        <form method="post" action="/ejercicioDos">
+            <label for="tNombre1">Primer Nombre:</label><br>
+            <input type="text" id="tNombre1" name="tNombre1"><br>
+            <br>
+            <label for="tNombre2">Segundo Nombre:</label><br>
+            <input type="text" id="tNombre2" name="tNombre2"><br>
+            <br>
+            <label for="tNombre3">Tercer Nombre:</label><br>
+            <input type="text" id="tNombre3" name="tNombre3"><br>
+            <br>
+
+            <input type="submit" value="Comparar">
+            <a href="/" class="button">Volver</a>
+            <br><br>
+            {% if conclusion %}
+                <p>{{conclusion}}</p>
+            {% endif %}
+            <br>
+            {% if caracteres %}
+               <p> El nombre tiene: {{caracteres}} caracteres</p>
+            {% endif %}
+        </form>
+    </div>
+</body>
+</html>
